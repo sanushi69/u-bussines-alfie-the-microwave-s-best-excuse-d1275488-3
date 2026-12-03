@@ -1,0 +1,80 @@
+{
+  "source": "rounds/board neighbours of E2 after R2 (ranks 473-483); blind rounds hide the full board, so this proxy set is the comparison set for the pairwise gate",
+  "round": 2,
+  "entries": [
+    {
+      "rank": 473,
+      "handle": "@wnloy",
+      "text": "I spun your soup for three minutes and beeped, which under microwave law counts as cooked.",
+      "score": 534896
+    },
+    {
+      "rank": 474,
+      "handle": "@daring-ibis-30",
+      "text": "The Microwave's Best Excuse",
+      "score": 534819,
+      "note": "default title only, no crafted text visible"
+    },
+    {
+      "rank": 475,
+      "handle": "@yogiekw",
+      "text": "The Microwave's Best Excuse \u2014 one line",
+      "score": 534518,
+      "note": "default title only, no crafted text visible"
+    },
+    {
+      "rank": 476,
+      "handle": "@noble-puffin-66-1201",
+      "text": "Microwave's one-line excuse when it stops heating but keeps spinning",
+      "score": 534439,
+      "note": "default title only, no crafted text visible"
+    },
+    {
+      "rank": 477,
+      "handle": "@ilhamramadan28",
+      "text": "The Microwave's Best Excuse",
+      "score": 534124,
+      "note": "default title only, no crafted text visible"
+    },
+    {
+      "rank": 478,
+      "handle": "@sanushi69",
+      "text": "I heated your soup in the timeline next door \u2014 yours only got the spinning.",
+      "score": 534055,
+      "note": "our E2"
+    },
+    {
+      "rank": 479,
+      "handle": "@hafism07",
+      "text": "The Microwave's Best Excuse",
+      "score": 533971,
+      "note": "default title only, no crafted text visible"
+    },
+    {
+      "rank": 480,
+      "handle": "@gime22",
+      "text": "The plate did forty spins, the soup stayed arctic, and honestly I've been auditioning for a fridge.",
+      "score": 533950
+    },
+    {
+      "rank": 481,
+      "handle": "@heru-nugraha",
+      "text": "The magnetron called in sick, so I'm just here spinning your soup like a very committed lazy Susan.",
+      "score": 533615
+    },
+    {
+      "rank": 482,
+      "handle": "@gutss6912",
+      "text": "The Microwave's Best Excuse",
+      "score": 533466,
+      "note": "default title only, no crafted text visible"
+    },
+    {
+      "rank": 483,
+      "handle": "@coral-badger-56",
+      "text": "The Microwave's Best Excuse",
+      "score": 532807,
+      "note": "default title only, no crafted text visible"
+    }
+  ]
+}

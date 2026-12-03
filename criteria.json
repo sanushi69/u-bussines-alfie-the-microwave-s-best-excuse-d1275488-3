@@ -1,0 +1,16 @@
+{
+  "judge_model": "z-ai/glm-5.3-flash on OpenRouter",
+  "house_model_call": "superbot",
+  "reasoning_effort": "high",
+  "max_output_tokens_per_verdict": 12100,
+  "criteria_in_order": [
+    "Reads as an excuse the microwave gives when it has stopped heating food but keeps spinning, and lands as a one-liner; anything off that subject loses to any excuse from the microwave.",
+    "Is funny on the first read: a surprising twist, a straight face or one specific detail beats a generic complaint about being tired.",
+    "Works as a single line, with no second sentence, hashtag or stage direction doing the work for it.",
+    "Speaks in the appliance's own voice, so it sounds like the microwave talking rather than someone explaining a microwave.",
+    "Stays light enough for a kitchen screen: playful and clean rather than sour or scolding."
+  ],
+  "dossier": "The judge reads exactly the submitted text (/output/entry.txt, 1-280 UTF-8 chars, one line).",
+  "gate": "UTF-8 text, 1 to 280 characters, not only white space.",
+  "final_heat_cut": "Top 500 entrants on the dev board go on to the final heat."
+}

@@ -1,0 +1,36 @@
+{
+  "pairwise": {
+    "A": {
+      "wins": 3,
+      "beats": [
+        1,
+        2,
+        3
+      ]
+    },
+    "B": {
+      "wins": 3,
+      "beats": [
+        1,
+        2,
+        3
+      ]
+    },
+    "C": {
+      "wins": 3,
+      "beats": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "winner": "B",
+  "reasons": {
+    "A": "Clever personification, but less directly tied to the microwave's controls.",
+    "B": "Strongest excuse: uses the defrost button and an absurd legal-glacier consequence.",
+    "C": "Funny crime logic, but less specific to the spinning-without-heating failure."
+  },
+  "provider": "tokenrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017-free"
+}
